@@ -1,0 +1,44 @@
+{
+  "name": "@signicat/flint-rego-compiler",
+  "version": "0.1.0",
+  "description": "FLINT (Formal Language for the Interpretation of Normative Texts) to OPA/Rego compiler. Open-source legal-engineering primitive used inside Meridian for translating structured legal frames into machine-executable policy.",
+  "license": "Apache-2.0",
+  "author": "Signicat",
+  "homepage": "https://github.com/signicat/flint-rego-compiler",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/signicat/flint-rego-compiler.git"
+  },
+  "keywords": [
+    "flint",
+    "rego",
+    "opa",
+    "legal-engineering",
+    "compliance",
+    "ai-governance",
+    "regulatory-policy"
+  ],
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run --passWithNoTests",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "vitest": "^2.0.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
